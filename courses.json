@@ -1,0 +1,956 @@
+[
+  {
+    "file": "lessons/必修1_01-01_细胞是生命活动的基本单位_PBL生命边界策展工程_v1.0.html",
+    "title": "细胞是生命活动的基本单位 PBL策展版 1.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/cell-basics--interactive-v1-0.webp",
+      "thumbnail": "assets/previews/cell-basics--interactive-v1-0-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞是生命活动的基本单位 · PBL策展版 v1.0真实课件画面：让证据，覆盖一张错误的手稿。",
+      "scene": "让证据，覆盖一张错误的手稿。"
+    },
+    "latest": false,
+    "route": "courses/cell-basics/interactive-v1-0/",
+    "design": "学生先记录观察，再用证据修正解释；比较动物、植物与单细胞的层级，最后答辩并生成报告。",
+    "difference": "本站当前独立方案，重点包括：历史透镜、细胞分裂证据与同行评审；T2宿主比较和同位素标记顺序。",
+    "suitableFor": "适合围绕历史透镜、细胞分裂证据与同行评审组织观察与讨论。"
+  },
+  {
+    "file": "lessons/必修1_01-02_细胞的多样性和统一性_微观物种海关与光学镜检局_v1.0.html",
+    "title": "细胞的多样性和统一性 镜检海关版 1.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/cell-diversity--interactive-v1-0.webp",
+      "thumbnail": "assets/previews/cell-diversity--interactive-v1-0-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞的多样性和统一性 · 镜检海关版 v1.0真实课件画面：你的手向左，物像往哪走？",
+      "scene": "你的手向左，物像往哪走？"
+    },
+    "latest": false,
+    "route": "courses/cell-diversity/interactive-v1-0/",
+    "design": "先亲手操作显微镜，再扫描物种结构，最后用结构证据纠正常见分类误区。",
+    "difference": "本站当前独立方案，重点包括：高低倍镜切换、移片方向与视野计数；八种生物扫描与分类通关。",
+    "suitableFor": "适合围绕高低倍镜切换、移片方向与视野计数组织观察与讨论。"
+  },
+  {
+    "file": "lessons/必修1_02-01_细胞中的元素和化合物_BAUHAUS_BIO-ALCHEMY生命元素炼金工坊_v1.0.html",
+    "title": "细胞中的元素和化合物 包豪斯实验版 1.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/elements--interactive-v1-0.webp",
+      "thumbnail": "assets/previews/elements--interactive-v1-0-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞中的元素和化合物 · 包豪斯实验版 v1.0真实课件画面：拿走的是水，为什么元素会换座？",
+      "scene": "拿走的是水，为什么元素会换座？"
+    },
+    "latest": false,
+    "route": "courses/elements/interactive-v1-0/",
+    "design": "先澄清统计口径，再选材料、配试剂和解释现象；把每个结论与具体条件及对照联系起来。",
+    "difference": "本站当前独立方案，重点包括：鲜干重守恒模型与大量、微量元素分拣；真实食材本底与纯物质对照。",
+    "suitableFor": "适合围绕鲜干重守恒模型与大量、微量元素分拣组织观察与讨论。"
+  },
+  {
+    "file": "lessons/必修1_02-02_细胞中的无机物_深空生命维生局_v1.0.html",
+    "title": "细胞中的无机物 深空维生版 1.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/inorganics--interactive-v1-0.webp",
+      "thumbnail": "assets/previews/inorganics--interactive-v1-0-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞中的无机物 · 深空维生版 v1.0真实课件画面：水的“引力魔术”，先从正负两端开始。",
+      "scene": "水的“引力魔术”，先从正负两端开始。"
+    },
+    "latest": false,
+    "route": "courses/inorganics/interactive-v1-0/",
+    "design": "从微观相互作用出发，用变量调节与回补对照支持结构功能判断。",
+    "difference": "本站当前独立方案，重点包括：水分子极性、氢键及种子失水观察；自由水与结合水、生理状态联动。",
+    "suitableFor": "适合围绕水分子极性、氢键及种子失水观察组织观察与讨论。"
+  },
+  {
+    "file": "lessons/必修1_02-03_细胞中的糖类和脂质_细胞能量造物局_v1.0.html",
+    "title": "细胞中的糖类和脂质 能量造物版 1.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/carbohydrate-lipid--interactive-v1-0.webp",
+      "thumbnail": "assets/previews/carbohydrate-lipid--interactive-v1-0-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞中的糖类和脂质 · 能量造物版 v1.0真实课件画面：糖类，不只是“甜甜的一块”。",
+      "scene": "糖类，不只是“甜甜的一块”。"
+    },
+    "latest": false,
+    "route": "courses/carbohydrate-lipid/interactive-v1-0/",
+    "design": "把材料分类转为拼装与实验，再明确氧化比较与种子曲线的条件，避免脱离对象套用结论。",
+    "difference": "本站当前独立方案，重点包括：单糖拼装、糖类分类及显色对照；脂肪酸结构与等质量氧化比较。",
+    "suitableFor": "适合围绕单糖拼装、糖类分类及显色对照组织观察与讨论。"
+  },
+  {
+    "file": "蛋白质生命架构实验室.html",
+    "title": "蛋白质 原版 1.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/protein--original.webp",
+      "thumbnail": "assets/previews/protein--original-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "蛋白质 · 原版 v1.0真实课件画面：蛋白质 是生命活动的主要承担者；相连之后，还需要空间秩序。",
+      "scene": "蛋白质 是生命活动的主要承担者；相连之后，还需要空间秩序。"
+    },
+    "latest": false,
+    "route": "courses/protein/original/",
+    "design": "把分子组装、脱水缩合与折叠串联，先动手再解释结构与功能。",
+    "difference": "本站当前独立方案，重点包括：识别氨基酸共同结构与 R 基差异；逐步形成肽键并观察脱水缩合。",
+    "suitableFor": "适合围绕识别氨基酸共同结构与 R 基差异组织观察与讨论。"
+  },
+  {
+    "file": "核酸训练实验室.html",
+    "title": "核酸 原版 1.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/nucleic--original.webp",
+      "thumbnail": "assets/previews/nucleic--original-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "核酸 · 原版 v1.0真实课件画面：从平面，走向双螺旋",
+      "scene": "从平面，走向双螺旋"
+    },
+    "latest": false,
+    "route": "courses/nucleic/original/",
+    "design": "从核苷酸拼装到互补配对，让遗传信息成为可操作的结构模型。",
+    "difference": "本站当前独立方案，重点包括：DNA 与 RNA 核苷酸组装校验；碱基配对任务与序列切换。",
+    "suitableFor": "适合围绕DNA 与 RNA 核苷酸组装校验组织观察与讨论。"
+  },
+  {
+    "file": "细胞膜_边界研究所_v1.0.html",
+    "title": "细胞膜 原版 1.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/membrane--original.webp",
+      "thumbnail": "assets/previews/membrane--original-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞膜 · 原版 v1.0真实课件画面：边界，并非封闭的墙；它让细胞独立，也让细胞保持联系。",
+      "scene": "边界，并非封闭的墙；它让细胞独立，也让细胞保持联系。"
+    },
+    "latest": false,
+    "route": "courses/membrane/original/",
+    "design": "以边界证据与膜模型试验建立结构解释，再讨论物质和信息交流。",
+    "difference": "本站当前独立方案，重点包括：完整与受损细胞膜对照；膜分子搭建和标记蛋白混合演示。",
+    "suitableFor": "适合围绕完整与受损细胞膜对照组织观察与讨论。"
+  },
+  {
+    "file": "细胞器图鉴_2D互动版_v1.0.html",
+    "title": "细胞器 原版 1.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/organelles--original.webp",
+      "thumbnail": "assets/previews/organelles--original-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞器 · 原版 v1.0真实课件画面：微小的结构，各有一份工作。；线粒体；放在一起，差别才清楚。",
+      "scene": "微小的结构，各有一份工作。；线粒体；放在一起，差别才清楚。"
+    },
+    "latest": false,
+    "route": "courses/organelles/original/",
+    "design": "在同一2D画布比较结构，并沿分泌路径看分工如何形成协作。",
+    "difference": "本站当前独立方案，重点包括：2D 图鉴逐项观察与结构标注；膜结构分类归档任务。",
+    "suitableFor": "适合围绕2D 图鉴逐项观察与结构标注组织观察与讨论。"
+  },
+  {
+    "file": "lessons/必修1_03-02_分泌蛋白_膜上旅程_v1.2.html",
+    "title": "分泌蛋白 膜上旅程·转位分选修订版 1.2",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/secretion--signal-golgi-v1-2.webp",
+      "thumbnail": "assets/previews/secretion--signal-golgi-v1-2-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "分泌蛋白v1.2真实课件画面：高尔基体糖链修饰与前后对照",
+      "scene": "进一步加工与糖链修饰"
+    },
+    "latest": false,
+    "route": "courses/secretion/signal-golgi-v1-2/",
+    "design": "沿用原版的膜区室剖面与同步放大，把课堂反馈中缺少的两个动态环节补入同一条货物路线。",
+    "difference": "重点补齐游离核糖体起始、信号肽露出和共同转移，并显示高尔基体加工前后及货物分类变化。",
+    "suitableFor": "适合分泌蛋白合成运输的机制精讲与过程纠错。"
+  },
+  {
+    "file": "分泌蛋白_膜上旅程_v1.1.html",
+    "title": "分泌蛋白 原版 1.1",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/secretion--original.webp",
+      "thumbnail": "assets/previews/secretion--original-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "分泌蛋白 · 原版 v1.1真实课件画面：沿着一条蛋白质，读懂膜的协作。；边合成，边进入",
+      "scene": "沿着一条蛋白质，读懂膜的协作。；边合成，边进入"
+    },
+    "latest": false,
+    "route": "courses/secretion/original/",
+    "design": "沿蛋白质的路线逐步预测，让膜系统协作在连续过程里显现。",
+    "difference": "保留v1.1膜上旅程方案；v1.2进一步补充核糖体—新生链共同转移和高尔基修饰、分选、包装。",
+    "suitableFor": "适合原有课堂流程回看；精讲转移与分选优先v1.2。"
+  },
+  {
+    "file": "分泌蛋白_膜上旅程_v1.0.html",
+    "title": "分泌蛋白 历史原版 1.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/secretion--legacy.webp",
+      "thumbnail": "assets/previews/secretion--legacy-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "分泌蛋白 · 历史原版 v1.0真实课件画面：一条蛋白质，如何走出细胞？；边合成，边进入。",
+      "scene": "一条蛋白质，如何走出细胞？；边合成，边进入。"
+    },
+    "latest": false,
+    "route": "courses/secretion/legacy/",
+    "design": "沿蛋白质的路线逐步预测，让膜系统协作在连续过程里显现。",
+    "difference": "沿分泌通路建立初始流程图像；尚未采用v1.2的信号肽转移与高尔基加工强化动画。",
+    "suitableFor": "适合查看初始方案，详细机制优先选择v1.2。"
+  },
+  {
+    "file": "workbuddy/3.3细胞核的结构和功能.html",
+    "title": "细胞核的结构和功能 经典实验课堂版 1.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/nucleus--workbuddy.webp",
+      "thumbnail": "assets/previews/nucleus--workbuddy-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞核的结构和功能 · 经典实验课堂版 v1.0真实课件画面：环节三拆开\"总控室\" —— 3D 细胞核模型",
+      "scene": "环节三拆开\"总控室\" —— 3D 细胞核模型"
+    },
+    "latest": false,
+    "route": "courses/nucleus/workbuddy/",
+    "design": "先提出谁控制细胞的问题，通过实验提出结论，再回到结构。",
+    "difference": "按教材结构与经典实验组织，与完整 PBL 工程和三幕精讲版并列。",
+    "suitableFor": "适合日常课堂主讲，作为教师指定默认方案。"
+  },
+  {
+    "file": "lessons/必修1_03-03_细胞核的结构和功能_PBL普罗米修斯工程_课堂精讲_v2.0.html",
+    "title": "细胞核的结构和功能 中央金库·课堂精讲版 2.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/nucleus--prometheus-v2.webp",
+      "thumbnail": "assets/previews/nucleus--prometheus-v2-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞核的结构和功能 · 中央金库·课堂精讲版 v2.0真实课件画面",
+      "scene": "围绕证据、四个结构与核质协作三幕展开，用两次操作看清美西螈黑白体色结果。"
+    },
+    "latest": false,
+    "route": "courses/nucleus/prometheus-v2/",
+    "design": "把完整工程任务压缩为证据—结构—功能三幕，用一幅主图和一句结论建立视觉层级，减少课堂操作负担。",
+    "difference": "将工程版内容收敛为证据、结构、核质协作三幕；黑白美西螈以可见体色呈现，降低操作负担。",
+    "suitableFor": "适合一课时精讲、突出核心概念和实验因果。"
+  },
+  {
+    "file": "lessons/必修1_03-03_细胞核的结构和功能_PBL普罗米修斯工程_v1.0.html",
+    "title": "细胞核的结构和功能 PBL普罗米修斯版 1.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/nucleus--prometheus-v1.webp",
+      "thumbnail": "assets/previews/nucleus--prometheus-v1-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞核的结构和功能 · PBL普罗米修斯版 v1.0真实课件画面",
+      "scene": "用四类经典实验、核孔通行和核仁调校，装配一颗能够解释的细胞核。"
+    },
+    "latest": false,
+    "route": "courses/nucleus/prometheus-v1/",
+    "design": "以合成细胞金库为主线，把经典实验、核孔选择性与核仁功能拆成可操作的工程验收。",
+    "difference": "完整PBL工程方案，覆盖多组核功能实验、核孔协议、核仁调校与染色质折叠，探究环节较多。",
+    "suitableFor": "适合项目活动、自主探索或分次使用。"
+  },
+  {
+    "file": "lessons/必修1_04-01_被动运输_PBL绿洲与仿生膜工程_v1.2_课堂轻量版.html",
+    "title": "被动运输 绿洲仿生膜课堂轻量版 1.2",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/passive--oasis-v1.webp",
+      "thumbnail": "assets/previews/passive--oasis-v1-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "被动运输 · PBL绿洲仿生膜版 v1.0真实课件画面",
+      "scene": "调节渗透装置、抢救紫洋葱，比较通道与载体介导的被动运输。"
+    },
+    "latest": true,
+    "route": "courses/passive/oasis-guided-v1-2/",
+    "design": "将农业急救与仿生膜研发串联，以预测—操作—审稿质询的节奏建立渗透与被动运输概念。",
+    "difference": "内联页面所需样式和手册图标，打开课件时省去两次第三方脚本下载。 保留定位提示和原实验。",
+    "suitableFor": "适合围绕长颈漏斗、U形管与渗透平衡判断组织观察与讨论。"
+  },
+  {
+    "file": "lessons/必修1_04-01_被动运输_PBL绿洲与仿生膜工程_v1.1_课堂引导版.html",
+    "title": "被动运输 绿洲仿生膜课堂引导版 v1.1",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/passive--oasis-v1.webp",
+      "thumbnail": "assets/previews/passive--oasis-v1-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "被动运输 · PBL绿洲仿生膜版 v1.0真实课件画面",
+      "scene": "调节渗透装置、抢救紫洋葱，比较通道与载体介导的被动运输。"
+    },
+    "latest": false,
+    "route": "courses/passive/oasis-guided-v1-1/",
+    "design": "将农业急救与仿生膜研发串联，以预测—操作—审稿质询的节奏建立渗透与被动运输概念。",
+    "difference": "四个实验区加入随进度更新的操作提示，并可直接定位到控件。",
+    "suitableFor": "适合围绕长颈漏斗、U形管与渗透平衡判断组织观察与讨论。"
+  },
+  {
+    "file": "lessons/必修1_04-01_被动运输_PBL绿洲与仿生膜工程_v1.0.html",
+    "title": "被动运输 PBL绿洲仿生膜版 1.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/passive--oasis-v1.webp",
+      "thumbnail": "assets/previews/passive--oasis-v1-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "被动运输 · PBL绿洲仿生膜版 v1.0真实课件画面",
+      "scene": "调节渗透装置、抢救紫洋葱，比较通道与载体介导的被动运输。"
+    },
+    "latest": false,
+    "route": "courses/passive/oasis-v1/",
+    "design": "将农业急救与仿生膜研发串联，以预测—操作—审稿质询的节奏建立渗透与被动运输概念。",
+    "difference": "本版侧重：长颈漏斗、U形管与渗透平衡判断；紫洋葱质壁分离、复原及溶质进入追踪。同号版本以方案名称区分，不视为相互替代。",
+    "suitableFor": "适合围绕长颈漏斗、U形管与渗透平衡判断组织观察与讨论。"
+  },
+  {
+    "file": "workbuddy/4.1被动运输.html",
+    "title": "被动运输 渗透实验版 1.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/passive--workbuddy.webp",
+      "thumbnail": "assets/previews/passive--workbuddy-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "被动运输 · 渗透实验版 v1.0真实课件画面：🧅 植物细胞的质壁分离与复原",
+      "scene": "🧅 植物细胞的质壁分离与复原"
+    },
+    "latest": false,
+    "route": "courses/passive/workbuddy/",
+    "design": "由水的运动推理细胞变化，再比较被动运输的不同方式。",
+    "difference": "本版侧重：渗透作用实验与预测题；动物细胞吸失水、植物质壁分离与复原。同号版本以方案名称区分，不视为相互替代。",
+    "suitableFor": "适合围绕渗透作用实验与预测题组织观察与讨论。"
+  },
+  {
+    "file": "workbuddy/4.2主动运输与胞吞胞吐.html",
+    "title": "主动运输与胞吞胞吐 钠钾泵与囊泡演示版 2.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/active--workbuddy.webp",
+      "thumbnail": "assets/previews/active--workbuddy-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "主动运输与胞吞胞吐 · 钠钾泵与囊泡演示版 v2.0真实课件画面：🔬 明星打工人：钠钾泵（Na⁺-K⁺ 泵）",
+      "scene": "🔬 明星打工人：钠钾泵（Na⁺-K⁺ 泵）"
+    },
+    "latest": false,
+    "route": "courses/active/workbuddy/",
+    "design": "先从逆浓度现象提出问题，再借具体模型说明不同运输机制。",
+    "difference": "本版侧重：浓度坡挑战与运输方式对比；钠钾泵逐步播放。同号版本以方案名称区分，不视为相互替代。",
+    "suitableFor": "适合围绕浓度坡挑战与运输方式对比组织观察与讨论。"
+  },
+  {
+    "file": "lessons/必修1_04-02_主动运输与胞吞胞吐_跨膜逆流引擎与液态囊泡工坊_v2.0.html",
+    "title": "主动运输与胞吞胞吐 逆流引擎与囊泡工坊版 2.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/active--counterflow-v2.webp",
+      "thumbnail": "assets/previews/active--counterflow-v2-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "主动运输与胞吞胞吐 · 逆流引擎与囊泡工坊版 v2.0真实课件画面",
+      "scene": "驱动离子泵、协同转运和囊泡运输，再用氧气曲线与培养液数据检验解释。"
+    },
+    "latest": false,
+    "route": "courses/active/counterflow-v2/",
+    "design": "以机械水坝呈现离子势能，以液态膜动画呈现囊泡拓扑，让学生先操作再用曲线与证据判别。",
+    "difference": "本版侧重：小肠上皮三运输装置与Na⁺梯度联动；胞吞胞吐、膜蛋白参与及膜面积变化。同号版本以方案名称区分，不视为相互替代。",
+    "suitableFor": "适合围绕小肠上皮三运输装置与Na⁺梯度联动组织观察与讨论。"
+  },
+  {
+    "file": "主动运输与胞吞胞吐_细胞物流港_v1.0.html",
+    "title": "主动运输与胞吞胞吐 原版 1.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/active--original.webp",
+      "thumbnail": "assets/previews/active--original-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "主动运输与胞吞胞吐 · 原版 v1.0真实课件画面：过一道膜，有多少种办法？",
+      "scene": "过一道膜，有多少种办法？"
+    },
+    "latest": false,
+    "route": "courses/active/original/",
+    "design": "以物流任务逐项比较证据，避免仅凭载体或物质大小下结论。",
+    "difference": "本版侧重：控制载体和供能，比较主动运输条件；胞吞步骤排序和动画观察。同号版本以方案名称区分，不视为相互替代。",
+    "suitableFor": "适合围绕控制载体和供能，比较主动运输条件组织观察与讨论。"
+  },
+  {
+    "file": "workbuddy/5.1降低化学反应的活化能.html",
+    "title": "降低活化能的酶 过氧化氢实验版 2.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/enzyme--workbuddy.webp",
+      "thumbnail": "assets/previews/enzyme--workbuddy-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "降低活化能的酶 · 过氧化氢实验版 v2.0真实课件画面：🧪 比较过氧化氢在不同条件下的分解",
+      "scene": "🧪 比较过氧化氢在不同条件下的分解"
+    },
+    "latest": false,
+    "route": "courses/enzyme/workbuddy/",
+    "design": "并排对照实验与能量路径，把反应快慢和催化原因对应起来。",
+    "difference": "本版侧重：过氧化氢四管实验和检测记录；无催化、Fe³⁺、酶的能量路径比较。同号版本以方案名称区分，不视为相互替代。",
+    "suitableFor": "适合围绕过氧化氢四管实验和检测记录组织观察与讨论。"
+  },
+  {
+    "file": "降低活化能的酶_催化现场_v1.0.html",
+    "title": "降低活化能的酶 原版 1.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/enzyme--original.webp",
+      "thumbnail": "assets/previews/enzyme--original-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "降低活化能的酶 · 原版 v1.0真实课件画面：气泡多，不等于答案完整；先选一组，再说出理由。",
+      "scene": "气泡多，不等于答案完整；先选一组，再说出理由。"
+    },
+    "latest": false,
+    "route": "courses/enzyme/original/",
+    "design": "并排对照实验与能量路径，把反应快慢和催化原因对应起来。",
+    "difference": "本版侧重：不同条件反应速率比较与活化能路径；酶和底物结合的逐步演示。同号版本以方案名称区分，不视为相互替代。",
+    "suitableFor": "适合围绕不同条件反应速率比较与活化能路径组织观察与讨论。"
+  },
+  {
+    "file": "workbuddy/5.2细胞的能量货币ATP.html",
+    "title": "ATP 细胞银行情境版 2.0.1",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/atp--workbuddy.webp",
+      "thumbnail": "assets/previews/atp--workbuddy-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "ATP · 细胞银行情境版 v2.0.1真实课件画面：🔬 拆开 ATP：一枚\"现金\"的内部构造",
+      "scene": "🔬 拆开 ATP：一枚\"现金\"的内部构造"
+    },
+    "latest": false,
+    "route": "courses/atp/workbuddy/",
+    "design": "将分子变化与具体细胞工作耦联，区分整体反应释能与单纯断键。",
+    "difference": "本版侧重：荧光恢复条件比较；ATP 部件辨认和水解、合成演示。同号版本以方案名称区分，不视为相互替代。",
+    "suitableFor": "适合围绕荧光恢复条件比较组织观察与讨论。"
+  },
+  {
+    "file": "ATP_细胞能量交换站_v1.0.html",
+    "title": "ATP 原版 1.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/atp--original.webp",
+      "thumbnail": "assets/previews/atp--original-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "ATP · 原版 v1.0真实课件画面：细胞怎样支付每一次工作？；选对角色，再解释“货币”。",
+      "scene": "细胞怎样支付每一次工作？；选对角色，再解释“货币”。"
+    },
+    "latest": false,
+    "route": "courses/atp/original/",
+    "design": "将分子变化与具体细胞工作耦联，区分整体反应释能与单纯断键。",
+    "difference": "本版侧重：腺嘌呤、核糖、磷酸基团分层辨认；整体水解反应与泵的工作周期对照。同号版本以方案名称区分，不视为相互替代。",
+    "suitableFor": "适合围绕腺嘌呤、核糖、磷酸基团分层辨认组织观察与讨论。"
+  },
+  {
+    "file": "lessons/必修1_05-03_有氧呼吸_从碳流到质子动力图谱_v2.0.html",
+    "title": "有氧呼吸 · 从碳流到质子动力 有氧呼吸图谱版 2.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/respiration--aerobic-atlas-v2.webp",
+      "thumbnail": "assets/previews/respiration--aerobic-atlas-v2-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "有氧呼吸图谱 v2.0 的课件实景，展示线粒体剖面与三阶段入口",
+      "scene": "有氧呼吸 · 从碳流到质子动力"
+    },
+    "latest": false,
+    "route": "courses/respiration/aerobic-atlas-v2/",
+    "design": "用线粒体剖面定位反应，再把示踪、内膜干预与实验依据对应起来。",
+    "difference": "有氧呼吸专题，新增同位素示踪、膜干预和人工膜重构。无氧呼吸与应用可选整节课版本。",
+    "suitableFor": "适合有氧呼吸课时的过程讲解、读图推理和课后复习。"
+  },
+  {
+    "file": "workbuddy/5.3细胞呼吸的原理和应用.html",
+    "title": "细胞呼吸 酵母菌实验版 2.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/respiration--workbuddy.webp",
+      "thumbnail": "assets/previews/respiration--workbuddy-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞呼吸 · 酵母菌实验版 v2.0真实课件画面：参观主车间：有氧呼吸三阶段",
+      "scene": "参观主车间：有氧呼吸三阶段"
+    },
+    "latest": false,
+    "route": "courses/respiration/workbuddy/",
+    "design": "用碳与能量的去向追踪反应，再对照有氧和无氧途径。",
+    "difference": "本版侧重：酵母菌实验中 CO₂ 和酒精检测；有氧呼吸三阶段与两类无氧途径。同号版本以方案名称区分，不视为相互替代。",
+    "suitableFor": "适合围绕酵母菌实验中 CO₂ 和酒精检测组织观察与讨论。"
+  },
+  {
+    "file": "细胞呼吸_碳的旅程_v1.0.html",
+    "title": "细胞呼吸 原版 1.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/respiration--original.webp",
+      "thumbnail": "assets/previews/respiration--original-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞呼吸 · 原版 v1.0真实课件画面：把反应，放回正确的位置。；先定位，再追踪。",
+      "scene": "把反应，放回正确的位置。；先定位，再追踪。"
+    },
+    "latest": false,
+    "route": "courses/respiration/original/",
+    "design": "用碳与能量的去向追踪反应，再对照有氧和无氧途径。",
+    "difference": "本版侧重：有氧呼吸与无氧途径的过程观察；通过情境比较物质去向与能量变化。同号版本以方案名称区分，不视为相互替代。",
+    "suitableFor": "适合围绕有氧呼吸与无氧途径的过程观察组织观察与讨论。"
+  },
+  {
+    "file": "光合作用_一束光的温室_v1.0.html",
+    "title": "光合作用 原版 1.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/photosynthesis--original.webp",
+      "thumbnail": "assets/previews/photosynthesis--original-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "光合作用 · 原版 v1.0真实课件画面：把一束光，变成生长的可能。",
+      "scene": "把一束光，变成生长的可能。"
+    },
+    "latest": false,
+    "route": "courses/photosynthesis/original/",
+    "design": "把光、反应位置和限制条件联动，鼓励先预测再调节变量。",
+    "difference": "本站当前独立方案，重点包括：叶绿体结构及反应分区观察；水与二氧化碳的氧标记对照。",
+    "suitableFor": "适合围绕叶绿体结构及反应分区观察组织观察与讨论。"
+  },
+  {
+    "file": "细胞的增殖_一分为二放映室_v1.0.html",
+    "title": "细胞的增殖 原版 1.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/division--original.webp",
+      "thumbnail": "assets/previews/division--original-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞的增殖 · 原版 v1.0真实课件画面：分裂放映室",
+      "scene": "分裂放映室"
+    },
+    "latest": false,
+    "route": "courses/division/original/",
+    "design": "像导演一样推进分裂时序，用行为与数量联动解释遗传信息分配。",
+    "difference": "本站当前独立方案，重点包括：细胞周期与植物、动物有丝分裂放映；DNA 与染色体数量核算。",
+    "suitableFor": "适合围绕细胞周期与植物、动物有丝分裂放映组织观察与讨论。"
+  },
+  {
+    "file": "细胞的分化_同源异职展_v1.0.html",
+    "title": "细胞的分化 原版 1.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/differentiation--original.webp",
+      "thumbnail": "assets/previews/differentiation--original-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞的分化 · 原版 v1.0真实课件画面：同源。异职。；从相同的起点，走向不同的分工。",
+      "scene": "同源。异职。；从相同的起点，走向不同的分工。"
+    },
+    "latest": false,
+    "route": "courses/differentiation/original/",
+    "design": "以相同基因组的不同分工为线索，比较基因表达与细胞功能。",
+    "difference": "本站当前独立方案，重点包括：细胞职责匹配与分裂分化比较；DNA、RNA、蛋白质证据链排序。",
+    "suitableFor": "适合围绕细胞职责匹配与分裂分化比较组织观察与讨论。"
+  },
+  {
+    "file": "细胞的衰老和死亡_生命维护现场_v1.0.html",
+    "title": "细胞的衰老和死亡 原版 1.0",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/aging--original.webp",
+      "thumbnail": "assets/previews/aging--original-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞的衰老和死亡 · 原版 v1.0真实课件画面：变老，留下了哪些线索？",
+      "scene": "变老，留下了哪些线索？"
+    },
+    "latest": false,
+    "route": "courses/aging/original/",
+    "design": "用现场证据与分类决策区分衰老、凋亡及其他死亡情境。",
+    "difference": "本站当前独立方案，重点包括：衰老特征及端粒、损伤解释情境；细胞凋亡与坏死的对照动画。",
+    "suitableFor": "适合围绕衰老特征及端粒、损伤解释情境组织观察与讨论。"
+  },
+  {
+    "file": "lessons/课堂定位_cell-basics_v1.1.html",
+    "title": "细胞是生命活动的基本单位 课堂定位版 1.1",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/cell-basics--interactive-v1-0-guided-20261203.webp",
+      "thumbnail": "assets/previews/cell-basics--interactive-v1-0-guided-20261203-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞是生命活动的基本单位 · 课堂定位版真实画面",
+      "scene": "让证据，覆盖一张错误的手稿。"
+    },
+    "latest": true,
+    "route": "courses/cell-basics/interactive-v1-0-guided-20261203/",
+    "design": "学生先记录观察，再用证据修正解释；比较动物、植物与单细胞的层级，最后答辩并生成报告。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "difference": "基于PBL策展版 v1.0；增加 4 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+    "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。"
+  },
+  {
+    "file": "lessons/课堂定位_cell-diversity_v1.1.html",
+    "title": "细胞的多样性和统一性 课堂定位版 1.1",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/cell-diversity--interactive-v1-0-guided-20261203.webp",
+      "thumbnail": "assets/previews/cell-diversity--interactive-v1-0-guided-20261203-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞的多样性和统一性 · 课堂定位版真实画面",
+      "scene": "你的手向左，物像往哪走？"
+    },
+    "latest": true,
+    "route": "courses/cell-diversity/interactive-v1-0-guided-20261203/",
+    "design": "先亲手操作显微镜，再扫描物种结构，最后用结构证据纠正常见分类误区。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "difference": "基于镜检海关版 v1.0；增加 4 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+    "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。"
+  },
+  {
+    "file": "lessons/课堂定位_elements_v1.1.html",
+    "title": "细胞中的元素和化合物 课堂定位版 1.1",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/elements--interactive-v1-0-guided-20261203.webp",
+      "thumbnail": "assets/previews/elements--interactive-v1-0-guided-20261203-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞中的元素和化合物 · 课堂定位版真实画面",
+      "scene": "拿走的是水，为什么元素会换座？"
+    },
+    "latest": true,
+    "route": "courses/elements/interactive-v1-0-guided-20261203/",
+    "design": "先澄清统计口径，再选材料、配试剂和解释现象；把每个结论与具体条件及对照联系起来。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "difference": "基于包豪斯实验版 v1.0；增加 4 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+    "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。"
+  },
+  {
+    "file": "lessons/课堂定位_inorganics_v1.1.html",
+    "title": "细胞中的无机物 课堂定位版 1.1",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/inorganics--interactive-v1-0-guided-20261203.webp",
+      "thumbnail": "assets/previews/inorganics--interactive-v1-0-guided-20261203-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞中的无机物 · 课堂定位版真实画面",
+      "scene": "水的“引力魔术”，先从正负两端开始。"
+    },
+    "latest": true,
+    "route": "courses/inorganics/interactive-v1-0-guided-20261203/",
+    "design": "从微观相互作用出发，用变量调节与回补对照支持结构功能判断。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "difference": "基于深空维生版 v1.0；增加 4 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+    "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。"
+  },
+  {
+    "file": "lessons/课堂定位_carbohydrate-lipid_v1.1.html",
+    "title": "细胞中的糖类和脂质 课堂定位版 1.1",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/carbohydrate-lipid--interactive-v1-0-guided-20261203.webp",
+      "thumbnail": "assets/previews/carbohydrate-lipid--interactive-v1-0-guided-20261203-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞中的糖类和脂质 · 课堂定位版真实画面",
+      "scene": "糖类，不只是“甜甜的一块”。"
+    },
+    "latest": true,
+    "route": "courses/carbohydrate-lipid/interactive-v1-0-guided-20261203/",
+    "design": "把材料分类转为拼装与实验，再明确氧化比较与种子曲线的条件，避免脱离对象套用结论。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "difference": "基于能量造物版 v1.0；增加 4 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+    "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。"
+  },
+  {
+    "file": "课堂定位_protein_v1.1.html",
+    "title": "蛋白质 课堂定位版 1.1",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/protein--original-guided-20261203.webp",
+      "thumbnail": "assets/previews/protein--original-guided-20261203-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "蛋白质 · 课堂定位版真实画面",
+      "scene": "蛋白质 是生命活动的主要承担者；相连之后，还需要空间秩序。"
+    },
+    "latest": true,
+    "route": "courses/protein/original-guided-20261203/",
+    "design": "把分子组装、脱水缩合与折叠串联，先动手再解释结构与功能。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "difference": "基于原版 v1.0；增加 4 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+    "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。"
+  },
+  {
+    "file": "课堂定位_nucleic_v1.1.html",
+    "title": "核酸 课堂定位版 1.1",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/nucleic--original-guided-20261203.webp",
+      "thumbnail": "assets/previews/nucleic--original-guided-20261203-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "核酸 · 课堂定位版真实画面",
+      "scene": "从平面，走向双螺旋"
+    },
+    "latest": true,
+    "route": "courses/nucleic/original-guided-20261203/",
+    "design": "从核苷酸拼装到互补配对，让遗传信息成为可操作的结构模型。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "difference": "基于原版 v1.0；增加 4 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+    "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。"
+  },
+  {
+    "file": "课堂定位_membrane_v1.1.html",
+    "title": "细胞膜 课堂定位版 1.1",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/membrane--original-guided-20261203.webp",
+      "thumbnail": "assets/previews/membrane--original-guided-20261203-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞膜 · 课堂定位版真实画面",
+      "scene": "边界，并非封闭的墙；它让细胞独立，也让细胞保持联系。"
+    },
+    "latest": true,
+    "route": "courses/membrane/original-guided-20261203/",
+    "design": "以边界证据与膜模型试验建立结构解释，再讨论物质和信息交流。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "difference": "基于原版 v1.0；增加 5 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+    "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。"
+  },
+  {
+    "file": "课堂定位_organelles_v1.1.html",
+    "title": "细胞器 课堂定位版 1.1",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/organelles--original-guided-20261203.webp",
+      "thumbnail": "assets/previews/organelles--original-guided-20261203-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞器 · 课堂定位版真实画面",
+      "scene": "微小的结构，各有一份工作。；线粒体；放在一起，差别才清楚。"
+    },
+    "latest": true,
+    "route": "courses/organelles/original-guided-20261203/",
+    "design": "在同一2D画布比较结构，并沿分泌路径看分工如何形成协作。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "difference": "基于原版 v1.0；增加 4 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+    "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。"
+  },
+  {
+    "file": "lessons/课堂定位_secretion_v1.3.html",
+    "title": "分泌蛋白 课堂定位版 1.3",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/secretion--signal-golgi-v1-2-guided-20261203.webp",
+      "thumbnail": "assets/previews/secretion--signal-golgi-v1-2-guided-20261203-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "分泌蛋白 · 课堂定位版真实画面",
+      "scene": "进一步加工与糖链修饰"
+    },
+    "latest": true,
+    "route": "courses/secretion/signal-golgi-v1-2-guided-20261203/",
+    "design": "沿用原版的膜区室剖面与同步放大，把课堂反馈中缺少的两个动态环节补入同一条货物路线。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "difference": "基于膜上旅程·转位分选修订版 v1.2；增加 4 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+    "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。"
+  },
+  {
+    "file": "lessons/课堂定位_nucleus_v2.1.html",
+    "title": "细胞核的结构和功能 课堂定位版 2.1",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/nucleus--prometheus-v2-guided-20261203.webp",
+      "thumbnail": "assets/previews/nucleus--prometheus-v2-guided-20261203-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞核的结构和功能 · 课堂定位版真实画面",
+      "scene": "围绕证据、四个结构与核质协作三幕展开，用两次操作看清美西螈黑白体色结果。"
+    },
+    "latest": true,
+    "route": "courses/nucleus/prometheus-v2-guided-20261203/",
+    "design": "把完整工程任务压缩为证据—结构—功能三幕，用一幅主图和一句结论建立视觉层级，减少课堂操作负担。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "difference": "基于中央金库·课堂精讲版 v2.0；增加 4 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+    "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。"
+  },
+  {
+    "file": "lessons/课堂定位_active_v2.1.html",
+    "title": "主动运输与胞吞胞吐 课堂定位版 2.1",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/active--counterflow-v2-guided-20261203.webp",
+      "thumbnail": "assets/previews/active--counterflow-v2-guided-20261203-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "主动运输与胞吞胞吐 · 课堂定位版真实画面",
+      "scene": "驱动离子泵、协同转运和囊泡运输，再用氧气曲线与培养液数据检验解释。"
+    },
+    "latest": false,
+    "route": "courses/active/counterflow-v2-guided-20261203/",
+    "design": "以机械水坝呈现离子势能，以液态膜动画呈现囊泡拓扑，让学生先操作再用曲线与证据判别。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "difference": "基于逆流引擎与囊泡工坊版 v2.0；增加 6 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+    "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。"
+  },
+  {
+    "file": "课堂定位_enzyme_v1.1.html",
+    "title": "降低活化能的酶 课堂定位版 1.1",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/enzyme--original-guided-20261203.webp",
+      "thumbnail": "assets/previews/enzyme--original-guided-20261203-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "降低活化能的酶 · 课堂定位版真实画面",
+      "scene": "气泡多，不等于答案完整；先选一组，再说出理由。"
+    },
+    "latest": true,
+    "route": "courses/enzyme/original-guided-20261203/",
+    "design": "并排对照实验与能量路径，把反应快慢和催化原因对应起来。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "difference": "基于原版 v1.0；增加 5 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+    "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。"
+  },
+  {
+    "file": "课堂定位_atp_v1.1.html",
+    "title": "ATP 课堂定位版 1.1",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/atp--original-guided-20261203.webp",
+      "thumbnail": "assets/previews/atp--original-guided-20261203-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "ATP · 课堂定位版真实画面",
+      "scene": "细胞怎样支付每一次工作？；选对角色，再解释“货币”。"
+    },
+    "latest": true,
+    "route": "courses/atp/original-guided-20261203/",
+    "design": "将分子变化与具体细胞工作耦联，区分整体反应释能与单纯断键。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "difference": "基于原版 v1.0；增加 5 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+    "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。"
+  },
+  {
+    "file": "lessons/课堂定位_respiration_v2.1.html",
+    "title": "细胞呼吸 课堂定位版 2.1",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/respiration--aerobic-atlas-v2-guided-20261203.webp",
+      "thumbnail": "assets/previews/respiration--aerobic-atlas-v2-guided-20261203-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞呼吸 · 课堂定位版真实画面",
+      "scene": "有氧呼吸 · 从碳流到质子动力"
+    },
+    "latest": true,
+    "route": "courses/respiration/aerobic-atlas-v2-guided-20261203/",
+    "design": "用线粒体剖面定位反应，再把示踪、内膜干预与实验依据对应起来。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "difference": "基于有氧呼吸图谱版 v2.0；增加 5 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+    "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。"
+  },
+  {
+    "file": "课堂定位_photosynthesis_v1.1.html",
+    "title": "光合作用 课堂定位版 1.1",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/photosynthesis--original-guided-20261203.webp",
+      "thumbnail": "assets/previews/photosynthesis--original-guided-20261203-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "光合作用 · 课堂定位版真实画面",
+      "scene": "把一束光，变成生长的可能。"
+    },
+    "latest": true,
+    "route": "courses/photosynthesis/original-guided-20261203/",
+    "design": "把光、反应位置和限制条件联动，鼓励先预测再调节变量。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "difference": "基于原版 v1.0；增加 5 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+    "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。"
+  },
+  {
+    "file": "课堂定位_division_v1.1.html",
+    "title": "细胞的增殖 课堂定位版 1.1",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/division--original-guided-20261203.webp",
+      "thumbnail": "assets/previews/division--original-guided-20261203-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞的增殖 · 课堂定位版真实画面",
+      "scene": "分裂放映室"
+    },
+    "latest": true,
+    "route": "courses/division/original-guided-20261203/",
+    "design": "像导演一样推进分裂时序，用行为与数量联动解释遗传信息分配。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "difference": "基于原版 v1.0；增加 5 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+    "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。"
+  },
+  {
+    "file": "课堂定位_differentiation_v1.1.html",
+    "title": "细胞的分化 课堂定位版 1.1",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/differentiation--original-guided-20261203.webp",
+      "thumbnail": "assets/previews/differentiation--original-guided-20261203-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞的分化 · 课堂定位版真实画面",
+      "scene": "同源。异职。；从相同的起点，走向不同的分工。"
+    },
+    "latest": true,
+    "route": "courses/differentiation/original-guided-20261203/",
+    "design": "以相同基因组的不同分工为线索，比较基因表达与细胞功能。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "difference": "基于原版 v1.0；增加 4 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+    "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。"
+  },
+  {
+    "file": "课堂定位_aging_v1.1.html",
+    "title": "细胞的衰老和死亡 课堂定位版 1.1",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/aging--original-guided-20261203.webp",
+      "thumbnail": "assets/previews/aging--original-guided-20261203-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "细胞的衰老和死亡 · 课堂定位版真实画面",
+      "scene": "变老，留下了哪些线索？"
+    },
+    "latest": true,
+    "route": "courses/aging/original-guided-20261203/",
+    "design": "用现场证据与分类决策区分衰老、凋亡及其他死亡情境。 用“当前动作—观察目标—定位入口”降低操作负担。",
+    "difference": "基于原版 v1.0；增加 5 组操作路径、真实控件定位与可收起提示，原实验和练习保留。",
+    "suitableFor": "适合课堂投屏讲解，尤其首次使用、需要快速找到下一步操作时。"
+  },
+  {
+    "file": "lessons/membrane-transport-3d.html",
+    "title": "主动运输与胞吞胞吐 3D 膜运输实验室 3.1",
+    "category": "cell",
+    "preview": {
+      "image": "assets/previews/active--membrane-transport-3d.webp",
+      "thumbnail": "assets/previews/active--membrane-transport-3d-640.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "主动运输与胞吞胞吐 · 3D 课件膜模型",
+      "scene": "从三维切开的膜片观察钠钾泵。"
+    },
+    "latest": true,
+    "route": "courses/active/membrane-transport-3d/",
+    "design": "对照 ATP 供应，随后用旋转与切面追踪膜颈、融合孔和货物所在的位置。",
+    "difference": "重绘磷脂双分子层与膜蛋白，加入电镜暗—亮—暗视图，三种运输共用膜结构。",
+    "suitableFor": "适合高一新授、投屏逐步讲解与课后自主回看。"
+  }
+]
